@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="format_labels" translatable="false">
+        <item>@string/fmt_txt</item>
+        <item>@string/fmt_docx</item>
+        <item>@string/fmt_pdf</item>
+    </string-array>
+    <string-array name="format_values" translatable="false">
+        <item>txt</item>
+        <item>docx</item>
+        <item>pdf</item>
+    </string-array>
+    <string-array name="format_default" translatable="false">
+        <item>txt</item>
+        <item>pdf</item>
+    </string-array>
+    <string-array name="log_keep_labels" translatable="false">
+        <item>10</item>
+        <item>30</item>
+        <item>100</item>
+    </string-array>
+    <string-array name="log_keep_values" translatable="false">
+        <item>10</item>
+        <item>30</item>
+        <item>100</item>
+    </string-array>
+</resources>

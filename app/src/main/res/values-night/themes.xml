@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TreeViewer" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#BFC2FF</item>
+        <item name="colorOnPrimary">#1B168F</item>
+        <item name="colorPrimaryContainer">#3430B0</item>
+        <item name="colorOnPrimaryContainer">#E0E0FF</item>
+        <item name="colorSecondary">#6FD8C9</item>
+        <item name="colorOnSecondary">#003731</item>
+        <item name="colorSecondaryContainer">#005048</item>
+        <item name="colorOnSecondaryContainer">#8CF5E5</item>
+        <item name="colorTertiary">#FBBF24</item>
+        <item name="android:colorBackground">#121318</item>
+        <item name="colorSurface">#121318</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

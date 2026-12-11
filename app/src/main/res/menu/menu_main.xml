@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_choose" android:icon="@drawable/ic_folder_open"
+        android:title="@string/choose_folder" app:showAsAction="ifRoom" />
+    <item android:id="@+id/action_rescan" android:icon="@drawable/ic_refresh"
+        android:title="@string/rescan" app:showAsAction="ifRoom" />
+    <item android:id="@+id/action_export" android:title="@string/export" />
+    <item android:id="@+id/action_expand_all" android:title="@string/expand_all" />
+    <item android:id="@+id/action_collapse_all" android:title="@string/collapse_all" />
+    <item android:id="@+id/action_select_all" android:title="@string/select_all" />
+    <item android:id="@+id/action_select_none" android:title="@string/select_none" />
+    <item android:id="@+id/action_debug_log" android:title="@string/debug_log" />
+    <item android:id="@+id/action_settings" android:title="@string/settings" />
+    <item android:id="@+id/action_about" android:title="@string/about" />
+</menu>

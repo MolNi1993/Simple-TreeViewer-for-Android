@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/log_share" android:icon="@drawable/ic_share"
+        android:title="@string/log_share" app:showAsAction="ifRoom" />
+    <item android:id="@+id/log_save" android:icon="@drawable/ic_save"
+        android:title="@string/log_save" app:showAsAction="ifRoom" />
+    <item android:id="@+id/log_activate" android:title="@string/log_activate_now" />
+    <item android:id="@+id/log_copy" android:title="@string/log_copy" />
+    <item android:id="@+id/log_refresh" android:title="@string/log_refresh" />
+    <item android:id="@+id/log_delete_old" android:title="@string/log_delete_old" />
+</menu>

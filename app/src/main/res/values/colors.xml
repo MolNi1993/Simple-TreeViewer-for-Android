@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="folder_amber">#F59E0B</color>
+    <color name="file_grey">#64748B</color>
+    <color name="type_image">#EC4899</color>
+    <color name="type_video">#8B5CF6</color>
+    <color name="type_audio">#10B981</color>
+    <color name="type_doc">#2563EB</color>
+    <color name="type_archive">#B45309</color>
+    <color name="type_code">#0891B2</color>
+    <color name="type_apk">#16A34A</color>
+</resources>

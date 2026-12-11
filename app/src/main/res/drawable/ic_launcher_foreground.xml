@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.9" android:scaleY="0.9">
+        <!-- Schatten -->
+        <path android:fillColor="#33000000"
+            android:pathData="M29,33h10l3,3h16a2.5,2.5 0,0 1,2.5 2.5v11a2.5,2.5 0,0 1,-2.5 2.5h-29a2.5,2.5 0,0 1,-2.5 -2.5v-14a2.5,2.5 0,0 1,2.5 -2.5z"/>
+        <!-- Stammordner: Rückseite -->
+        <path android:fillColor="#FFF59E0B"
+            android:pathData="M28.5,30h10l3,3h16a2.5,2.5 0,0 1,2.5 2.5v11a2.5,2.5 0,0 1,-2.5 2.5h-29a2.5,2.5 0,0 1,-2.5 -2.5v-14a2.5,2.5 0,0 1,2.5 -2.5z"/>
+        <!-- Stammordner: Vorderseite mit Verlauf -->
+        <path android:pathData="M26,37.5h34v9a2.5,2.5 0,0 1,-2.5 2.5h-29a2.5,2.5 0,0 1,-2.5 -2.5z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="26" android:startY="37.5"
+                    android:endX="26" android:endY="49">
+                    <item android:offset="0" android:color="#FFFDE68A"/>
+                    <item android:offset="1" android:color="#FFFBBF24"/>
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- Baumlinien -->
+        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="3"
+            android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M34,50V74Q34,79 39,79H45M34,58H45M34,68.5H45"/>
+        <!-- Knotenpunkte -->
+        <path android:fillColor="#FFFFFFFF"
+            android:pathData="M34,58m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0M34,68.5m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0"/>
+        <!-- Unterordner-Zeile -->
+        <path android:fillColor="#FFFCD34D"
+            android:pathData="M48,54.5h32a3.5,3.5 0,0 1,0 7h-32a3.5,3.5 0,0 1,0 -7z"/>
+        <path android:fillColor="#FFF59E0B"
+            android:pathData="M50,56h3l1,1h4.5v3h-8.5z"/>
+        <!-- Datei-Zeilen -->
+        <path android:fillColor="#FFFFFFFF"
+            android:pathData="M48,65h24a3.5,3.5 0,0 1,0 7h-24a3.5,3.5 0,0 1,0 -7z"/>
+        <path android:fillColor="#E6FFFFFF"
+            android:pathData="M48,75.5h18a3.5,3.5 0,0 1,0 7h-18a3.5,3.5 0,0 1,0 -7z"/>
+        <path android:fillColor="#FF2563EB"
+            android:pathData="M50.5,66.8h4.5l1.5,1.5v2.2h-6z"/>
+        <path android:fillColor="#FF0D9488"
+            android:pathData="M50.5,77.3h4.5l1.5,1.5v2.2h-6z"/>
+    </group>
+</vector>

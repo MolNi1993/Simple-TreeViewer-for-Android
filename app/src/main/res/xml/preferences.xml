@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory
+        app:key="cat_language"
+        app:title="@string/pref_cat_language"
+        app:iconSpaceReserved="false">
+        <!-- Kopfzeile klappt die 11 Sprachen auf/zu (standardmäßig eingeklappt);
+             die Sprach-Einträge werden im Code ergänzt. -->
+        <Preference
+            app:key="language"
+            app:title="@string/pref_language"
+            app:icon="@drawable/ic_language"
+            app:persistent="false" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        app:title="@string/pref_cat_output"
+        app:iconSpaceReserved="false">
+        <Preference
+            app:key="output_folder"
+            app:title="@string/pref_output_folder"
+            app:persistent="false"
+            app:iconSpaceReserved="false" />
+        <MultiSelectListPreference
+            app:key="default_formats"
+            app:title="@string/pref_formats"
+            app:entries="@array/format_labels"
+            app:entryValues="@array/format_values"
+            app:defaultValue="@array/format_default"
+            app:iconSpaceReserved="false" />
+        <EditTextPreference
+            app:key="file_prefix"
+            app:title="@string/pref_prefix"
+            app:defaultValue="TreeViewer"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        app:title="@string/pref_cat_report"
+        app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat
+            app:key="show_sizes"
+            app:title="@string/pref_sizes"
+            app:summary="@string/pref_sizes_sum"
+            app:defaultValue="true"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:key="show_dates"
+            app:title="@string/pref_dates"
+            app:defaultValue="false"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:key="folders_only"
+            app:title="@string/pref_folders_only"
+            app:summary="@string/pref_folders_only_sum"
+            app:defaultValue="false"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        app:title="@string/pref_cat_scan"
+        app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat
+            app:key="include_hidden"
+            app:title="@string/pref_hidden"
+            app:summary="@string/pref_hidden_sum"
+            app:defaultValue="false"
+            app:iconSpaceReserved="false" />
+        <Preference
+            app:key="all_files_access"
+            app:title="@string/pref_all_files"
+            app:persistent="false"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        app:title="@string/pref_cat_debug"
+        app:iconSpaceReserved="false">
+        <Preference
+            app:key="log_status"
+            app:title="@string/pref_log_status"
+            app:persistent="false"
+            app:selectable="false"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:key="log_now"
+            app:title="@string/pref_log_now"
+            app:summary="@string/pref_log_now_sum"
+            app:persistent="false"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:key="log_permanent"
+            app:title="@string/pref_log_permanent"
+            app:summary="@string/pref_log_permanent_sum"
+            app:defaultValue="false"
+            app:disableDependentsState="true"
+            app:iconSpaceReserved="false" />
+        <EditTextPreference
+            app:key="log_minutes_after_start"
+            app:title="@string/pref_log_minutes"
+            app:dialogMessage="@string/pref_log_minutes_msg"
+            app:defaultValue="1"
+            app:dependency="log_permanent"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:key="log_keep"
+            app:title="@string/pref_log_keep"
+            app:entries="@array/log_keep_labels"
+            app:entryValues="@array/log_keep_values"
+            app:defaultValue="30"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <Preference
+            app:key="log_open"
+            app:title="@string/pref_log_open"
+            app:persistent="false"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+</PreferenceScreen>
